@@ -9,7 +9,8 @@ class LevelSelectScene extends Phaser.Scene {
     this.add.rectangle(W / 2, H / 2, W, H, 0x0d0f26, 0.66);
     GDC.UI.title(this, W / 2, 80, 'ESCOLHA A FASE', 66);
     GDC.Audio.playMusic(this, 'menu');
-    const all = /[?&]all=1/.test(window.location.search);
+    // modo professor (Opcoes) libera todas as fases para usar o conteudo certo na aula
+    const all = /[?&]all=1/.test(window.location.search) || GDC.Settings.data.teacher;
     const unlocked = all ? 99 : GDC.Settings.data.unlocked;
     const L = GDC.Challenges.LEVELS, cw = 480, ch = 104;
     L.forEach((lv, i) => {

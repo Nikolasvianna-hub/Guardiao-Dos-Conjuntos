@@ -63,13 +63,14 @@ class MenuScene extends Phaser.Scene {
   options() {
     const s = GDC.Settings.data;
     const lab = (n, v) => `${n}: ${v ? 'LIGADO' : 'DESLIGADO'}`;
-    this.showDialog('OPÇÕES', 'Dicas: traço-guia e explicações.\nVelocidade lenta: balões descem mais devagar.\nAs escolhas ficam salvas neste aparelho.', [
+    this.showDialog('OPÇÕES', 'Dicas: traço-guia e explicações.\nVelocidade lenta: balões descem mais devagar.\nModo professor: libera todas as fases.', [
       { label: lab('EFEITOS', s.sfx), onClick: (c, b) => { s.sfx = !s.sfx; GDC.Settings.save(); b.setLabel(lab('EFEITOS', s.sfx)); } },
       { label: lab('MÚSICA', s.music), onClick: (c, b) => { s.music = !s.music; GDC.Settings.save(); b.setLabel(lab('MÚSICA', s.music)); } },
       { label: lab('DICAS', s.hints), onClick: (c, b) => { s.hints = !s.hints; GDC.Settings.save(); b.setLabel(lab('DICAS', s.hints)); } },
       { label: `VELOCIDADE: ${s.slow ? 'LENTA' : 'NORMAL'}`, onClick: (c, b) => { s.slow = !s.slow; GDC.Settings.save(); b.setLabel(`VELOCIDADE: ${s.slow ? 'LENTA' : 'NORMAL'}`); } },
+      { label: lab('PROFESSOR', s.teacher), onClick: (c, b) => { s.teacher = !s.teacher; GDC.Settings.save(); b.setLabel(lab('PROFESSOR', s.teacher)); } },
       { label: 'VOLTAR', onClick: (c) => c.destroy() },
-    ], { height: 680 });
+    ], { height: 760 });
   }
 
   quit() {
