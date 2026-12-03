@@ -28,6 +28,8 @@ Questionário on-line: [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLS
 | Avaliador | Escola | Enredo | Conteúdo | Usabilidade | Nota geral |
 | --- | --- | --- | --- | --- | --- |
 | Professor(a) 1 (Matemática, 2ª série, 15 anos de docência; respondeu em 03/12/2026) | Farias Brito | 4,3 | 4,7 | 3,9 | 8 (recomendaria: sim) |
+
+O questionário foi enviado a 5 professores do Ensino Médio. Só 1 respondeu; os outros 4 ficaram de responder e não retornaram até o prazo.
 | Professor(a) 2 | | | | | |
 | Professor(a) 3 | | | | | |
 
@@ -36,3 +38,5 @@ Questionário on-line: [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLS
 | Problema apontado | Quem apontou | Correção | Commit |
 | --- | --- | --- | --- |
 | "Muito rápido os balões ao descer"; nota 3/5 em "a velocidade dá tempo de pensar" | Professor(a) 1 | Fases 20% mais lentas, aceleração pela metade e opção VELOCIDADE: LENTA (−30%) | PR #13 |
+| Nota 4 em "as explicações ajudam a aprender" (e "explicações" foi o que mais gostou) | Professor(a) 1 | Explicação fica 3,2 s na tela (antes 1,8 s); balão que escapa mostra a resposta certa e o porquê | PR #15 |
+| Nota 4 em "usaria o jogo como apoio em sala de aula" | Professor(a) 1 | Opção PROFESSOR libera todas as fases | PR #15 |
