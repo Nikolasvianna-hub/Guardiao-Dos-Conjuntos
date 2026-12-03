@@ -21,11 +21,13 @@ const GDC = {
   SHOW_QUIT: true,
 
   // Estilo Magic Touch
+  SPEED_RAMP: 0.006,   // quanto a descida acelera a cada inimigo derrotado (era 0.012; reduzido apos a avaliacao)
+  SLOW_FACTOR: 0.7,    // VELOCIDADE: LENTA nas Opcoes/Pausa = 70% da velocidade normal
   POWER_EVERY: 5,      // a cada N inimigos surge um balao magico (gelo, raio ou vida)
   FREEZE_SECONDS: 4,   // duracao do gelo
 
   // Link do questionario de avaliacao (Google Forms). Vazio = botao AVALIAR escondido no menu.
-  FEEDBACK_URL: '',
+  FEEDBACK_URL: 'https://docs.google.com/forms/d/e/1FAIpQLSfx4GV-PWeYmVzBF4FjB_NotgQOLEqJnaGVm8aGhzYLbYv0KQ/viewform',
 };
 
 // Textos de ajuda usados no menu e dentro da fase
