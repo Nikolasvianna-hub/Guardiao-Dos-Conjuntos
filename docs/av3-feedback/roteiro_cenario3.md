@@ -23,9 +23,11 @@ Atualização no estilo Magic Touch, mantendo as 6 fases:
 
 ## Respostas
 
+Questionário on-line: [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSfx4GV-PWeYmVzBF4FjB_NotgQOLEqJnaGVm8aGhzYLbYv0KQ/viewform) (também no botão AVALIAR do jogo). Médias na escala de 1 a 5.
+
 | Avaliador | Escola | Enredo | Conteúdo | Usabilidade | Nota geral |
 | --- | --- | --- | --- | --- | --- |
-| Professor(a) 1 | | | | | |
+| Professor(a) 1 (Matemática, 2ª série, 15 anos de docência; respondeu em 03/12/2026) | Farias Brito | 4,3 | 4,7 | 3,9 | 8 (recomendaria: sim) |
 | Professor(a) 2 | | | | | |
 | Professor(a) 3 | | | | | |
 
@@ -33,4 +35,4 @@ Atualização no estilo Magic Touch, mantendo as 6 fases:
 
 | Problema apontado | Quem apontou | Correção | Commit |
 | --- | --- | --- | --- |
-| | | | |
+| "Muito rápido os balões ao descer"; nota 3/5 em "a velocidade dá tempo de pensar" | Professor(a) 1 | Fases 20% mais lentas, aceleração pela metade e opção VELOCIDADE: LENTA (−30%) | PR #13 |
