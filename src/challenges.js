@@ -183,22 +183,22 @@
   const EVERY = Object.keys(ALL);
 
   C.LEVELS = [
-    { id: 1, name: 'Símbolos do Reino', concept: 'Glossário: ∪ ∩ ∈ ⊂ ∅', gens: ['gName', 'gVenn'], n: 8, speed: 56, gap: 5.0, maxOn: 2,
+    { id: 1, name: 'Símbolos do Reino', concept: 'Glossário: ∪ ∩ ∈ ⊂ ∅', gens: ['gName', 'gVenn'], n: 8, speed: 45, gap: 5.0, maxOn: 2,
       story: 'Os servos do Paradoxo chegam trazendo símbolos. Aprenda o glossário do Reino!',
       how: 'Cada balão pede um símbolo. Desenhe o símbolo no ar. Exemplo: união pede ∪, um U.' },
-    { id: 2, name: 'Pertinência e União', concept: '∈  ⊂  ∪  ∩  ∅ com elementos', gens: ['gMember', 'gSetOp', 'gEmpty', 'gVenn'], n: 10, speed: 62, gap: 4.6, maxOn: 3,
+    { id: 2, name: 'Pertinência e União', concept: '∈  ⊂  ∪  ∩  ∅ com elementos', gens: ['gMember', 'gSetOp', 'gEmpty', 'gVenn'], n: 10, speed: 50, gap: 4.6, maxOn: 3,
       story: 'Os servos esconderam elementos dentro de conjuntos. Descubra quem pertence a quem!',
       how: 'Leia os conjuntos e desenhe o símbolo que liga um ao outro: ∈, ⊂, ∪, ∩ ou ∅.' },
-    { id: 3, name: 'Cardinalidade e Complemento', concept: '|A| e |Aᶜ| (quantos elementos)', gens: ['gCard', 'gCardOp', 'gComp'], n: 10, speed: 62, gap: 5.0, maxOn: 3,
+    { id: 3, name: 'Cardinalidade e Complemento', concept: '|A| e |Aᶜ| (quantos elementos)', gens: ['gCard', 'gCardOp', 'gComp'], n: 10, speed: 50, gap: 5.0, maxOn: 3,
       story: 'O Paradoxo roubou números do Reino. Conte os elementos para recuperá-los!',
       how: 'Agora a resposta é um NÚMERO. Conte e desenhe o dígito (1 a 9). |A| é a quantidade de elementos; Aᶜ é o que está fora de A.' },
-    { id: 4, name: 'Inclusão e Exclusão', concept: '|A∪B| = |A| + |B| − |A∩B|', gens: ['gIE', 'gContext', 'gCardOp'], n: 10, speed: 60, gap: 6.0, maxOn: 3,
+    { id: 4, name: 'Inclusão e Exclusão', concept: '|A∪B| = |A| + |B| − |A∩B|', gens: ['gIE', 'gContext', 'gCardOp'], n: 10, speed: 48, gap: 6.0, maxOn: 3,
       story: 'Os servos se escondem em dois grupos ao mesmo tempo. Não conte ninguém duas vezes!',
       how: 'Use |A∪B| = |A| + |B| − |A∩B| e desenhe o número. Problemas de turma funcionam igual.' },
-    { id: 5, name: 'Três Conjuntos', concept: '|A∪B∪C| com 3 conjuntos', gens: ['gIE3', 'gContext', 'gIE'], n: 10, speed: 58, gap: 7.0, maxOn: 3,
+    { id: 5, name: 'Três Conjuntos', concept: '|A∪B∪C| com 3 conjuntos', gens: ['gIE3', 'gContext', 'gIE'], n: 10, speed: 46, gap: 7.0, maxOn: 3,
       story: 'A Torre do Paradoxo tem três salas que se cruzam. Só a fórmula completa abre as portas!',
       how: 'Some os três, tire as interseções de 2 conjuntos e some de volta a interseção dos 3. Desenhe o número.' },
-    { id: 6, name: 'O Rei Paradoxo', concept: 'Tudo junto, com chefão', gens: EVERY, n: 12, speed: 66, gap: 5.4, maxOn: 3, boss: true,
+    { id: 6, name: 'O Rei Paradoxo', concept: 'Tudo junto, com chefão', gens: EVERY, n: 12, speed: 53, gap: 5.4, maxOn: 3, boss: true,
       story: 'O Rei Paradoxo desce do céu em um balão sombrio. Use tudo o que aprendeu!',
       how: 'Valem todos os tipos. Balões duplos têm 2 desafios em sequência. O Rei traz 3 desafios!' },
   ];

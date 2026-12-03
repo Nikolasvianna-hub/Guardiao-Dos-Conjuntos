@@ -104,10 +104,11 @@ class MagicScene extends Phaser.Scene {
     this.dlg = GDC.UI.dialog(this, 'PAUSA', 'O jogo está parado.', [
       { label: 'CONTINUAR', onClick: (c) => { c.destroy(); this.state = 'play'; } },
       { label: `DICAS: ${s.hints ? 'LIGADAS' : 'DESLIGADAS'}`, onClick: (c, b) => { s.hints = !s.hints; GDC.Settings.save(); b.setLabel(`DICAS: ${s.hints ? 'LIGADAS' : 'DESLIGADAS'}`); this.hideGhost(); if (!s.hints && this.helpBtn) this.helpBtn.setVisible(false); } },
+      { label: `VELOCIDADE: ${s.slow ? 'LENTA' : 'NORMAL'}`, onClick: (c, b) => { s.slow = !s.slow; GDC.Settings.save(); b.setLabel(`VELOCIDADE: ${s.slow ? 'LENTA' : 'NORMAL'}`); } },
       { label: 'COMO JOGAR', onClick: (c) => { c.destroy(); this.howto(); } },
       { label: 'GLOSSÁRIO', onClick: (c) => { c.destroy(); this.glossary(); } },
       { label: 'MENU', onClick: (c) => { c.destroy(); this.leave('MenuScene'); } },
-    ], { height: 700 });
+    ], { height: 770 });
   }
 
   howto() {
@@ -228,7 +229,7 @@ class MagicScene extends Phaser.Scene {
     }
     const blink = Math.floor(time / 140) % 2 === 0;
     for (const e of this.enemies.slice()) {
-      e.c.y += e.speed * dt * (1 + this.killed * 0.012) * slow;
+      e.c.y += e.speed * dt * (1 + this.killed * GDC.SPEED_RAMP) * slow * (GDC.Settings.data.slow ? GDC.SLOW_FACTOR : 1);
       // perto da linha, o balao pisca em vermelho (alerta de perigo)
       if (!e.power) e.balloon.setTint(e.c.y + e.bottom > this.hitY - 150 && blink ? 0xff7a7a : (this.freezeT > 0 ? 0xbff0ff : 0xffffff));
       if (e.c.y + e.bottom >= this.hitY) { if (e.power) this.losePower(e); else this.hurt(e); }
