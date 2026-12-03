@@ -332,6 +332,11 @@ class MagicScene extends Phaser.Scene {
   hurt(e) {
     if (e.dead) return;
     GDC.Audio.sfx(this, 'hurt');
+    // o aluno nao perde a chance de aprender: mostra qual era a resposta e por que
+    if (this.hints()) {
+      const it = e.items[e.idx];
+      this.banner(`A resposta era ${GDC.Challenges.charOf(it.answer)}. ${it.expl}`, 'rgba(120,20,30,0.85)');
+    }
     this.lives--; this.livesLost++; this.combo = 0;
     this.cameras.main.shake(250, 0.012);
     const flash = this.add.rectangle(GDC.W / 2, GDC.H / 2, GDC.W, GDC.H, 0xE5484D, 0.35).setDepth(800);
@@ -434,11 +439,12 @@ class MagicScene extends Phaser.Scene {
     this.tweens.add({ targets: t, y: y - 70, alpha: 0, duration: 900, ease: 'Cubic.easeOut', onComplete: () => t.destroy() });
   }
 
-  banner(str) {
+  banner(str, bg) {
     if (this.bannerTxt) this.bannerTxt.destroy();
-    const t = this.add.text(GDC.W / 2, 140, str, { fontFamily: GDC.FONT_BODY, fontSize: '18px', color: GDC.CSS.cream, backgroundColor: 'rgba(10,6,24,0.7)', padding: { x: 12, y: 7 }, align: 'center', wordWrap: { width: 470 } }).setOrigin(0.5, 0).setDepth(300);
+    const t = this.add.text(GDC.W / 2, 140, str, { fontFamily: GDC.FONT_BODY, fontSize: '20px', color: GDC.CSS.cream, backgroundColor: bg || 'rgba(10,6,24,0.78)', padding: { x: 14, y: 9 }, align: 'center', wordWrap: { width: 480 } }).setOrigin(0.5, 0).setDepth(300);
     this.bannerTxt = t;
-    this.tweens.add({ targets: t, alpha: 0, delay: 1800, duration: 400, onComplete: () => { if (this.bannerTxt === t) this.bannerTxt = null; t.destroy(); } });
+    // 3,2 s (antes 1,8 s): da tempo de ler a explicacao depois do acerto
+    this.tweens.add({ targets: t, alpha: 0, delay: 3200, duration: 400, onComplete: () => { if (this.bannerTxt === t) this.bannerTxt = null; t.destroy(); } });
   }
 
   /* ---------- traco-guia (dicas) ---------- */
